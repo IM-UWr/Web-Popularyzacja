@@ -134,18 +134,6 @@ o_popularyzacji_fakty:
     opis_en: "the usual length of the Wrocław Mathematical Marathon final: play goes
       on until one competitor is left"
     pozycja: false
-  - wartosc: Od 1991 roku
-    wartosc_en: Since 1991
-    opis: istnieje Fundacja Matematyków Wrocławskich (wcześniej Fundacja
-      Stypendialna Matematyków Wrocławskich)
-    opis_en: " the Wrocław Mathematicians Foundation exists (formerly the Wrocław
-      Mathematicians Scholarship Foundation)"
-    pozycja: false
-  - wartosc: 1191 uczestników
-    wartosc_en: 1191 participants
-    opis: zgromadził Matematyczny Marsz na Orientację w 2015 roku
-    opis_en: took part in the Mathematical Orienteering March in 2015.
-    pozycja: false
   - wartosc: 4051 uczestników
     wartosc_en: 4051 participants
     opis: wzięło udział w Maratonie Matematycznym w 2014 roku
